@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Royal Bites | Fresh & Delicious</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #fffaf2;
+  color: #29231f;
+}
+header {
+  background: #302018;
+  color: white;
+  padding: 22px;
+  text-align: center;
+}
+header h1 { margin: 0; font-size: 30px; }
+nav { margin-top: 15px; }
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 10px;
+}
+.hero {
+  text-align: center;
+  padding: 75px 20px;
+  background: #f4dfc3;
+}
+.hero h2 { font-size: 38px; margin: 0 0 15px; }
+.hero p { font-size: 18px; }
+.btn {
+  display: inline-block;
+  background: #a44725;
+  color: white;
+  padding: 13px 22px;
+  border-radius: 6px;
+  text-decoration: none;
+  margin-top: 12px;
+}
+section { padding: 40px 20px; text-align: center; }
+.menu {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(140px,1fr));
+  gap: 18px;
+  max-width: 850px;
+  margin: auto;
+}
+.food {
+  background: white;
+  padding: 22px 12px;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px #00000012;
+}
+.food .emoji { font-size: 42px; }
+.food h3 { margin-bottom: 8px; }
+.price { color: #a44725; font-weight: bold; }
+.about { background: #f4dfc3; }
+footer {
+  background: #302018;
+  color: white;
+  text-align: center;
+  padding: 22px;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>🍽️ Royal Bites</h1>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#menu">Menu</a>
+    <a href="#about">About</a>
+  </nav>
+</header>
+
+<div class="hero" id="home">
+  <h2>Welcome to Royal Bites!</h2>
+  <p>Fresh food. Great taste. Happy moments.</p>
+  <a class="btn" href="#menu">Explore Our Menu</a>
+</div>
+
+<section id="menu">
+  <h2>Our Popular Menu</h2>
+  <p>Made with love, served with happiness.</p>
+  <div class="menu">
+    <div class="food">
+      <div class="emoji">🍕</div>
+      <h3>Cheese Pizza</h3>
+      <p class="price">₹199</p>
+    </div>
+    <div class="food">
+      <div class="emoji">🍔</div>
+      <h3>Classic Burger</h3>
+      <p class="price">₹129</p>
+    </div>
+    <div class="food">
+      <div class="emoji">🍝</div>
+      <h3>White Sauce Pasta</h3>
+      <p class="price">₹179</p>
+    </div>
+    <div class="food">
+      <div class="emoji">🥤</div>
+      <h3>Cold Coffee</h3>
+      <p class="price">₹99</p>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <h2>About Royal Bites</h2>
+  <p>We believe every meal should be a special moment.</p>
+  <p>Welcome to our little world of delicious food!</p>
+</section>
+
+<footer>
+  <p>© 2026 Royal Bites - Demo Website</p>
+  <p>Made with ❤️ by a beginner web creator</p>
+</footer>
+
+</body>
+</html>
